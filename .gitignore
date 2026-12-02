@@ -1,0 +1,9 @@
+# Local browser profiles used during testing
+/.test-browser/
+/tests/.browser-workspace/
+
+# Generated test screenshots, audio, exports, and logs
+/tests/artifacts/
+
+# Local development dependencies
+node_modules/
